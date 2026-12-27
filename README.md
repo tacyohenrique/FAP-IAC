@@ -13,3 +13,5 @@ diff -ru --exclude=.terraform FAP-IAC/terraform ALPHATECH-IAC/terraform
 ```
 
 O comando mostra as diferenças sem alterar os arquivos. O lockfile da versão mantida pode incluir verificações para outras plataformas.
+
+[Trello público](https://trello.com/b/GJ2IFcZ9)
